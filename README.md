@@ -1,11 +1,9 @@
 ![image](Github.png)
 
 ## About Myself
-I'm Jadon, an aspiring software engineer with interests in app development and machine learning.  
+I'm an aspiring software engineer interested in building full-stack applications that solve practical problems and make people's lives easier. I enjoy taking an idea, understanding the problem behind it, and turning it into something useful while learning how the different parts of a system work together.
 
-My journey began at an early age by learning Lua to create video games using Roblox Studio. I have branched out since then to full-stack apps and machine learning models. I also like building software tools that have a helpful impact on people.
-
-I can work full-stack, but I prefer working on the backend. Whenever I do work on the frontend or UI, I like creating minimalistic designs inspired by Apple. 
+I'm currently expanding my experience with full-stack web development, exploring how frontend interfaces, backend services, and databases come together to build complete applications. I enjoy learning through hands-on development, understanding the technical decisions behind my implementations, and finding ways to improve the software I build.
 
 ## Skill Stack
 [![Languages](https://skillicons.dev/icons?i=cs,cpp,java,python,javascript,lua,html,css&theme=light)](https://skillicons.dev)
