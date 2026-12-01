@@ -9,5 +9,3 @@ I'm currently expanding my experience with full-stack web development, exploring
 [![Languages](https://skillicons.dev/icons?i=cs,cpp,java,python,javascript,lua,html,css&theme=light)](https://skillicons.dev)
 [![Frameworks](https://skillicons.dev/icons?i=nodejs,react,dotnet,mysql&theme=light)](https://skillicons.dev)
 [![Environments](https://skillicons.dev/icons?i=visualstudio,git&theme=light)](https://skillicons.dev)
-
-**Also comfortable with:** Repl.it
